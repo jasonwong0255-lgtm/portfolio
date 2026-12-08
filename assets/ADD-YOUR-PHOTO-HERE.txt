@@ -1,0 +1,2 @@
+Add your portrait photo to this folder and name it profile-photo.jpg.
+Use a JPG image; a square or portrait crop works best.
