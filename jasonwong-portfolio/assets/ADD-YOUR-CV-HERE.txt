@@ -1,0 +1,2 @@
+Add your CV as a PDF in this folder and name it Jason-Wong-CV.pdf.
+The Download CV button and View CV link will then work automatically.
